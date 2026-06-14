@@ -12,3 +12,8 @@ Source: Kaggle — Zomato Restaurants Data by Shruti Mehta
 3. Exploratory Data Analysis (5 Questions)
 4. Data Visualizations (6 Charts)
 5. Business Insights & Recommendations.
+
+## The Tools Used
+- Python, Pandas, NumPy
+- Matplotlib, Seaborn
+- Google Colab
